@@ -1,0 +1,27 @@
+{
+  "repo": "hengliyuan-us-nutrition-label-calculator",
+  "title": "Hengliyuan US Nutrition Label Calculator",
+  "short": "21 CFR 101.9 Nutrition Facts & claims",
+  "slug": "us-nutrition-label-calculator",
+  "component": "us-nutrition-label",
+  "version": "2.0.0",
+  "description": "Preview US FDA 21 CFR 101.9 Nutrition Facts panels (Standard, Simplified, Tabular), compute per-serving values from multi-ingredient recipes, evaluate FDA nutrient claims, and export vector SVG.",
+  "features": [
+    "21 CFR 101.9 rounding & %DV rules including FDA allulose calorie (0.4 kcal/g) and added-sugar exclusion guidance.",
+    "Built-in Recipe Builder with sweetener reference library, automated FDA nutrient-claim checks (Zero Calorie, Sugar Free, Reduced Sugar), and Standard/Simplified/Tabular formats.",
+    "Side-by-side base vs revised comparison, vector SVG + JSON/CSV downloads, and incoming handoffs from Blend Cost & Sugar Replacement."
+  ],
+  "limit": "Engineering planning preview only, not regulatory clearance or certified laboratory analysis. Final nutrition panels must verify lab assays and 21 CFR compliance.",
+  "topics": [
+    "nutrition-facts",
+    "fda",
+    "21-cfr-101-9",
+    "food-labeling",
+    "sweeteners",
+    "svg",
+    "react",
+    "vite",
+    "pwa",
+    "open-source"
+  ]
+}

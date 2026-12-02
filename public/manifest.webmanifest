@@ -1,0 +1,17 @@
+{
+  "name": "Hengliyuan US Nutrition Label Calculator",
+  "short_name": "21 CFR 101.9 Nutrition Facts & claims",
+  "description": "Preview US FDA 21 CFR 101.9 Nutrition Facts panels (Standard, Simplified, Tabular), compute per-serving values from multi-ingredient recipes, evaluate FDA nutrient claims, and export vector SVG.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f3",
+  "theme_color": "#063b33",
+  "icons": [
+    {
+      "src": "./assets/team-cover-en.png",
+      "sizes": "1280x640",
+      "type": "image/png"
+    }
+  ]
+}
